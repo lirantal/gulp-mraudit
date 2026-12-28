@@ -46,7 +46,7 @@
     "eslint-plugin-standard": "^5.0.0",
     "gulp-util": "^3.0.7",
     "nyc": "^18.0.0",
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "markdownlint-cli": "0.50.1"
   },
